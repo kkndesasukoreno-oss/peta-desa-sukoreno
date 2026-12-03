@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Peta Administrasi Desa Sukoreno, Kecamatan Umbulsari, Kabupaten Jember.">
+<title>Peta Administrasi Desa Sukoreno</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <img class="jember-logo" src="assets/logo-jember.png" alt="Lambang Kabupaten Jember">
+  <div class="heading">
+    <div class="eyebrow">SISTEM INFORMASI GEOGRAFIS DESA</div>
+    <h1>PETA ADMINISTRASI</h1>
+    <p class="village-title">DESA SUKORENO</p>
+    <p>KECAMATAN UMBULSARI · KABUPATEN JEMBER</p>
+  </div>
+  <div class="header-chip"><span class="pulse"></span> PETA INTERAKTIF</div>
+</header>
+<main class="layout">
+  <section class="map-card">
+    <div class="map-toolbar">
+      <div><span class="section-kicker">WILAYAH ADMINISTRASI</span><h2>Desa Sukoreno</h2><p class="subline">Pilih ikon pada peta untuk melihat foto, keterangan, dan tautan rute lokasi</p></div>
+      <div class="toolbar-actions"><button id="homeBtn" class="icon-btn" title="Kembali ke Desa Sukoreno" aria-label="Kembali ke Desa Sukoreno">⌂</button></div>
+    </div>
+    <div id="map" role="application" aria-label="Peta interaktif Desa Sukoreno"></div>
+    <div class="map-footer"><span><i class="legend-line"></i> Batas Desa Sukoreno (garis putus-putus)</span><span><i class="legend-dot"></i> Lokasi penting</span><span id="boundaryStatus" class="status">Memuat data batas wilayah...</span></div>
+  </section>
+  <aside class="side-panel" aria-label="Informasi peta">
+    <section class="panel compass-panel">
+      <div class="compass-rose" aria-label="Kompas arah mata angin">
+        <span class="dir dir-n">U</span><span class="dir dir-e">T</span><span class="dir dir-s">S</span><span class="dir dir-w">B</span>
+        <svg viewBox="0 0 100 100" role="img" aria-label="Mawar kompas empat arah"><circle cx="50" cy="50" r="39"/><circle cx="50" cy="50" r="29"/><path class="north-point" d="M50 8 L60 50 L50 43 L40 50 Z"/><path class="south-point" d="M50 92 L60 50 L50 57 L40 50 Z"/><path class="east-point" d="M92 50 L50 60 L57 50 L50 40 Z"/><path class="west-point" d="M8 50 L50 60 L43 50 L50 40 Z"/><circle class="compass-center" cx="50" cy="50" r="5"/></svg>
+      </div>
+      <div class="compass-caption"><span class="section-kicker">ORIENTASI PETA</span><h3>Arah Mata Angin</h3><p>U · Utara &nbsp; T · Timur<br>B · Barat &nbsp; S · Selatan</p></div>
+    </section>
+    <section class="panel legend-panel"><h3 class="panel-title">KETERANGAN PETA</h3><div class="legend-grid">
+      <div><span class="legend-icon">🕌</span> Masjid</div><div><span class="legend-icon">🗿</span> Situs Arca</div>
+      <div><span class="legend-icon">⛪</span> Gereja</div><div><span class="legend-icon">🏛️</span> Sanggar</div>
+      <div><span class="legend-icon">🛕</span> Pura</div><div><span class="legend-icon">🏢</span> Balai Desa</div>
+      <div><span class="legend-icon">📍</span> Tempat penting</div><div><span class="legend-icon">🛣️</span> Jalan</div>
+    </div></section>
+    <section class="panel boundary-panel"><h3 class="panel-title">BATAS WILAYAH DESA</h3><div class="boundary-list">
+      <div><b>Utara</b><span>Desa Mundurejo</span></div><div><b>Timur</b><span>Desa Gunungsari</span></div>
+      <div><b>Selatan</b><span>Desa Wonorejo</span></div><div><b>Barat</b><span>Kecamatan Kencong</span></div>
+    </div><p class="source-note">Garis polygon perlu diverifikasi dengan data batas administrasi resmi.</p></section>
+    <section class="panel places-panel"><div class="places-heading"><h3 class="panel-title">LOKASI PENTING</h3><span id="placeCount">8 lokasi</span></div><div id="placeList" class="place-list"></div></section>
+  </aside>
+</main>
+<section class="road-image-section" aria-label="Peta jalan Desa Sukoreno"><img src="assets/peta-jalan-sukoreno.webp" alt="Peta jalan dan dokumentasi wilayah Desa Sukoreno"></section>
+<footer class="site-footer">
+  <div class="footer-logos"><img src="assets/logo-uin.png" alt="Logo UIN Kiai Haji Achmad Siddiq Jember"><img src="assets/logo-lp2m.png" alt="Logo LP2M UIN KHAS Jember"><img src="assets/logo-kkn.png" alt="Logo KKN PAR 2026 Desa Sukoreno"></div>
+  <div class="footer-credit">KARYA KKN POSKO 61</div><p>MAHASISWA UNIVERSITAS ISLAM NEGERI<br>KIAI HAJI ACHMAD SIDDIQ JEMBER</p><div class="footer-year">2026</div>
+</footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="app.js"></script>
+</body></html>
