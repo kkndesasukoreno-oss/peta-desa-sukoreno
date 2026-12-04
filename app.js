@@ -2,14 +2,14 @@
 // Koordinat marker berikut masih berupa titik awal perkiraan. Verifikasi GPS diperlukan.
 const villageCenter=[-8.247449,113.3883084];
 const places=[
-{id:"goa",name:"Goa Maria",type:"Gereja",icon:"⛪",coords:[-8.2510,113.3850],image:"assets/goa-maria.jpg",desc:"Goa Maria, lokasi ziarah sebagaimana ditunjukkan pada foto."},
-{id:"baitur",name:"Masjid Baitur Rohman",type:"Masjid",icon:"🕌",coords:[-8.2510,113.3890],image:"assets/masjid-baitur-rohman.jpg",desc:"Masjid Baitur Rohman Desa Sukoreno."},
-{id:"sanggar",name:"Sanggar Candi Budaya",type:"Sanggar",icon:"🏛️",coords:[-8.2448,113.3890],image:"assets/sanggar-candi-budaya.jpg",desc:"Sanggar Candi Budaya Desa Sukoreno."},
-{id:"swasty",name:"Pura Swasty Dharma",type:"Pura",icon:"🛕",coords:[-8.2492,113.3845],image:"assets/pura-swasty-dharma.jpg",desc:"Pura Swasty Dharma Desa Sukoreno."},
-{id:"balai",name:"Balai Desa Sukoreno",type:"Balai desa",icon:"🏢",coords:[-8.2464,113.3920],image:"assets/balai-desa.jpg",desc:"Pusat pelayanan dan pemerintahan Desa Sukoreno."},
-{id:"attaqwa",name:"Masjid At-Taqwa",type:"Masjid",icon:"🕌",coords:[-8.2480,113.3921],image:"assets/masjid-at-taqwa.jpg",desc:"Masjid At-Taqwa Desa Sukoreno."},
-{id:"reco",name:"Reco",type:"Tempat penting",icon:"📍",coords:[-8.2458,113.3857],image:"assets/reco.jpg",desc:"Penanda lokasi Reco sebagaimana ditampilkan pada foto."},
-{id:"perwitosari",name:"Pura Perwitosari",type:"Pura",icon:"🛕",coords:[-8.2512,113.3922],image:"assets/pura-perwitosari.jpg",desc:"Pura Perwitosari Desa Sukoreno."}
+{id:"goa",name:"Goa Maria",type:"Gereja",icon:"⛪",coords:[-8.2510,113.3850],image:"goa-maria.jpg",desc:"Goa Maria, lokasi ziarah sebagaimana ditunjukkan pada foto."},
+{id:"baitur",name:"Masjid Baitur Rohman",type:"Masjid",icon:"🕌",coords:[-8.2510,113.3890],image:"masjid-baitur-rohman.jpg",desc:"Masjid Baitur Rohman Desa Sukoreno."},
+{id:"sanggar",name:"Sanggar Candi Budaya",type:"Sanggar",icon:"🏛️",coords:[-8.2448,113.3890],image:"sanggar-candi-budaya.jpg",desc:"Sanggar Candi Budaya Desa Sukoreno."},
+{id:"swasty",name:"Pura Swasty Dharma",type:"Pura",icon:"🛕",coords:[-8.2492,113.3845],image:"pura-swasty-dharma.jpg",desc:"Pura Swasty Dharma Desa Sukoreno."},
+{id:"balai",name:"Balai Desa Sukoreno",type:"Balai desa",icon:"🏢",coords:[-8.2464,113.3920],image:"balai-desa.jpg",desc:"Pusat pelayanan dan pemerintahan Desa Sukoreno."},
+{id:"attaqwa",name:"Masjid At-Taqwa",type:"Masjid",icon:"🕌",coords:[-8.2480,113.3921],image:"masjid-at-taqwa.jpg",desc:"Masjid At-Taqwa Desa Sukoreno."},
+{id:"reco",name:"Reco",type:"Tempat penting",icon:"📍",coords:[-8.2458,113.3857],image:"reco.jpg",desc:"Penanda lokasi Reco sebagaimana ditampilkan pada foto."},
+{id:"perwitosari",name:"Pura Perwitosari",type:"Pura",icon:"🛕",coords:[-8.2512,113.3922],image:"pura-perwitosari.jpg",desc:"Pura Perwitosari Desa Sukoreno."}
 ];
 const map=L.map("map",{zoomControl:true,scrollWheelZoom:true}).setView(villageCenter,15);
 L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Tiles &copy; Esri"}).addTo(map);
