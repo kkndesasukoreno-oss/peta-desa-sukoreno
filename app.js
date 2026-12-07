@@ -1,6 +1,6 @@
 // PETA ADMINISTRASI DESA SUKORENO
 // Koordinat marker berikut masih berupa titik awal perkiraan. Verifikasi GPS diperlukan.
-const villageCenter=[-8.251117,113.4004116];
+const villageCenter=[-8.2522702,113.4025656];
 const places=[
 {id:"goa",name:"Goa Maria",type:"Gereja",icon:"⛪",coords:[-8.2510641,113.3886953],image:"goa-maria.jpg",desc:"Goa Maria, lokasi ziarah sebagaimana ditunjukkan pada foto."},
 {id:"baitur",name:"Masjid Baitur Rohman",type:"Masjid",icon:"🕌",coords:[-8.250461,113.391932],image:"masjid-baitur-rohman.jpg",desc:"Masjid Baitur Rohman Desa Sukoreno."},
