@@ -6,7 +6,7 @@ const places=[
 {id:"baitur",name:"Masjid Baitur Rohman",type:"Masjid",icon:"🕌",coords:[-8.250461,113.391932],image:"masjid-baitur-rohman.jpg",desc:"Masjid Baitur Rohman Desa Sukoreno."},
 {id:"sanggar",name:"Sanggar Candi Busana",type:"Sanggar",icon:"🏛️",coords:[-8.248032,113.394523],image:"sanggar-candi-Busana.jpg",desc:"Sanggar Candi Busana Desa Sukoreno."},
 {id:"swasty",name:"Pura Swasty Dharma",type:"Pura",icon:"🛕",coords:[-8.249250, 113.387304],image:"pura-swasty-dharma.jpg",desc:"Pura Swasty Dharma Desa Sukoreno."},
-{id:"balai",name:"Balai Desa Sukoreno",type:"Balai desa",icon:"🏢",coords:[-8.249426,113.399873],image:"balai-desa.jpg",desc:"Pusat pelayanan dan pemerintahan Desa Sukoreno."},
+{id:"balai",name:"Kantor Desa Sukoreno",type:"Balai desa",icon:"🏢",coords:[-8.249426,113.399873],image:"balai-desa.jpg",desc:"Pusat pelayanan dan pemerintahan Desa Sukoreno."},
 {id:"attaqwa",name:"Masjid At-Taqwa",type:"Masjid",icon:"🕌",coords:[-8.256727,113.410842],image:"masjid-at-taqwa.jpg",desc:"Masjid At-Taqwa Desa Sukoreno."},
 {id:"reco",name:"Reco",type:"Tempat penting",icon:"📍",coords:[-8.245157,113.392098],image:"reco.jpg",desc:"Penanda lokasi Reco sebagaimana ditampilkan pada foto."},
 {id:"perwitosari",name:"Pura Perwitosari",type:"Pura",icon:"🛕",coords:[-8.254421,113.394924],image:"pura-perwitosari.jpg",desc:"Pura Perwitosari Desa Sukoreno."}
